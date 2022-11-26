@@ -11,7 +11,8 @@
   <packaging>war</packaging>
 
   <properties>
-    <jetty.plugin.version>9.0.6.v20130930</jetty.plugin.version>
+    <jetty.plugin.version>9.4.46.v20220331</jetty.plugin.version>
+    <war.plugin.version>3.3.2</war.plugin.version>
   </properties>
 
   <dependencies>
@@ -30,6 +31,14 @@
   </dependencies>
 
   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <artifactId>maven-war-plugin</artifactId>
+          <version>${war.plugin.version}</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <plugins>
       <plugin>
         <groupId>org.eclipse.jetty</groupId>
