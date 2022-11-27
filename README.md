@@ -1,6 +1,6 @@
 Phyraxi
 =======
-![Build status](https://travis-ci.org/mkoski/Phyraxi.svg?branch=master)
+![Build status](https://github.com/jakaarl/Phyraxi/actions/workflows/maven.yml/badge.svg)
 
 Modules
 -------
